@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2018" Created_Date="2018-05-30 09:35:00" Modified_Date="2026-10-22 14:00:59" Creator="Patrick" Comments="" ID="f8207f4835c7cc7ce2ec3e435ce99197">
+<VI_Package_Builder_Settings Version="2018" Created_Date="2018-05-30 09:35:00" Modified_Date="2026-12-14 16:41:21" Creator="Patrick" Comments="" ID="570f6bb148dc0cbf8564ec1e8448f1df">
   <Library_General_Settings>
     <Package_File_Name>Levylab_lib_Levylab_Instruments</Package_File_Name>
-    <Library_Version>1.15.14.57</Library_Version>
+    <Library_Version>1.15.15.58</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\lvsrc\2-Framework</Library_Source_Folder>
     <Library_Output_Folder>..\builds\Package</Library_Output_Folder>
@@ -20,10 +20,10 @@
       <Additional_External_Dependencies>levylab_lib_configuration &gt;=1.1.0.6</Additional_External_Dependencies>
       <Additional_External_Dependencies>levylab_lib_debug &gt;=1.2.1.10</Additional_External_Dependencies>
       <Additional_External_Dependencies>levylab_lib_logger &gt;=1.1.2.11</Additional_External_Dependencies>
-      <Additional_External_Dependencies>levylab_lib_logger_error &gt;=1.2.3.10</Additional_External_Dependencies>
+      <Additional_External_Dependencies>levylab_lib_logger_error &gt;=1.2.4.12</Additional_External_Dependencies>
       <Additional_External_Dependencies>levylab_lib_logger_pgsql &gt;=1.3.1.16</Additional_External_Dependencies>
       <Additional_External_Dependencies>levylab_lib_remote_control &gt;=1.4.2.21</Additional_External_Dependencies>
-      <Additional_External_Dependencies>levylab_lib_remote_control_zmq &gt;=1.3.7.30</Additional_External_Dependencies>
+      <Additional_External_Dependencies>levylab_lib_remote_control_zmq &gt;=1.5.1.34</Additional_External_Dependencies>
       <Additional_External_Dependencies>prirvin_lib_json_schema &gt;=0.2.0.9</Additional_External_Dependencies>
       <Package_Conflicts>levylab_lib_levylab_instruments &gt;=2.0.0.1</Package_Conflicts>
       <Package_Conflicts>levylab_lib_postgresql &gt;=1.4.0.22</Package_Conflicts>
@@ -51,8 +51,8 @@ An Instrument developed using this framework will have the access to the followi
       <Copyright/>
       <Packager/>
       <URL>https://github.com/levylabpitt/Instrument-Framework</URL>
-      <Release_Notes>[1.15.14]
-#201 Open SMO.vi tests for existing connection and preserves connection if one already exists</Release_Notes>
+      <Release_Notes>1.15.15
+- update dependencies</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -285,7 +285,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument-VIM\string to enum.vim</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>8794627EF6B11476E087D94DA8FBD5C5</GUID>
+      <GUID>E43B40E0E15433733C9F6BE6F2B5355E</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -446,7 +446,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\Framework\Instrument\Protected</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>661DC568D8C44437C982DDCD35D4216D</GUID>
+      <GUID>D31EE6284D1239BE357AC552EF888D41</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>0</Parent_Palette_Index>
@@ -523,7 +523,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument UI\Process.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>8C7DDAC7F5D73CE3DA0BE9C222AF2F72</GUID>
+      <GUID>835A5087F2D2CAABB92B9AC8509D10C0</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -838,7 +838,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\API\Instrument.sendMessageToProcess.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>29AA23DA18FAF87C9CC613ECEDE42D53</GUID>
+      <GUID>E85676A9A4D359CED8732DD31E266708</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -915,7 +915,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\API\Instrument.MessageToProcess.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>4ED7D174CB191196F1C66D84EB2C6B79</GUID>
+      <GUID>573DDABEAFAD8D20012A259EA758BF38</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1006,7 +1006,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\Framework\Instrument\Framework (for override)\commands</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>EF270AB01CD67158A714B1761C606EBF</GUID>
+      <GUID>EDA8AF0D3E6BD792A8E6B86E8D41F539</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1097,7 +1097,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\Framework\Instrument\Help\private</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>8B79749C13F9B7A6CF88C803698A566A</GUID>
+      <GUID>983ABA284F6D4E1B890049013AB321AE</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1188,7 +1188,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Overrides\enumerateStaticDependencies.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>E911224BD21CB11220C979A58388B521</GUID>
+      <GUID>1E3ACF4592EB37F39B4E3A9ADEDB16B2</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1363,7 +1363,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Private\Configure Debug Mode.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>8350A2067C25980C56FA524616611D08</GUID>
+      <GUID>8EDCB1A179BDA7C9EE7FA1596803CD84</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1580,7 +1580,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Protected\Instrument.Public API.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>59B828D0982951339EBCC7B25918DFF4</GUID>
+      <GUID>025D3FEB5E1426D2A077942B4548E3B7</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>1</Parent_Palette_Index>
@@ -1629,7 +1629,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Tests\Test JSON config.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>7972BC961595CE54E27BB715828C70CC</GUID>
+      <GUID>A79EE8D34D031AEB9078A4DEF3F65706</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -1720,7 +1720,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Framework (for override)\Handle Command.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>43239C554ED6A5FF338A480EAC472475</GUID>
+      <GUID>48A448A057B0249B4BFB6FAB62BE554F</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -1783,7 +1783,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Framework (for override)\Write Configuration File.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>2876DC247B86C8B9B78339538F311D81</GUID>
+      <GUID>358E9852C26E1DF99DEDDC719A714E59</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -1860,7 +1860,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Framework (for override)\Write Hardware.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>2C325713EB332B3B7331F7C472C8909E</GUID>
+      <GUID>524E7F8191B03801F7FC2C4C395FFBA9</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>5</Parent_Palette_Index>
@@ -2049,7 +2049,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\Instrument\Framework (for override)\Get SMO Database Paths.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>0EF2EF04EB369DFB58F68B4D28839EDB</GUID>
+      <GUID>A1436C3CD70CC631BDB275C849BC4279</GUID>
     </Functions_Palette_Data>
     <Functions_Palette_Data>
       <Parent_Palette_Index>6</Parent_Palette_Index>
@@ -2126,7 +2126,7 @@ An Instrument developed using this framework will have the access to the followi
         <Path>..\lvsrc\2-Framework\subsystems\Help\private\Minify jsonrpc id.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>C82BE65883D2B35DEB836A3C52D5301C</GUID>
+      <GUID>9AC72AD1910B290B3A623BED782B327C</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
